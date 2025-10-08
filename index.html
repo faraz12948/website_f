@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faraz Ahmed Bhuiyan - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #000000;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1rem;
+      text-align: left;
+      flex-wrap: wrap;
+    }
+
+    header img {
+      width: 200px;          /* Increased size */
+      height: 200px;         /* Increased size */
+      object-fit: cover;
+      border-radius: 0;      /* Square shape */
+      border: 4px solid white;
+      margin-right: 2.5rem;  /* More spacing between image and text */
+    }
+
+    .header-content {
+      max-width: 600px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    p {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+
+    .links a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 0.5rem 0 0;
+      font-size: 1rem;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    .download-btn {
+      background: #ffffff;
+      color: #000000;
+      padding: 0.7rem 1.2rem;
+      margin-top: 1rem;
+      border: 1px solid #000;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    .download-btn:hover {
+      background: #f5f5f5;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      border-bottom: 2px solid #000000;
+      padding-bottom: 0.3rem;
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      text-decoration: none;
+    }
+
+    footer {
+      background: #000000;
+      color: #ffffff;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      header img {
+        margin: 0 0 1rem 0;
+      }
+
+      .header-content {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="profile.jpeg" alt="Faraz Ahmed Bhuiyan" />
+    <div class="header-content">
+      <h1>Faraz Ahmed Bhuiyan</h1>
+      <p>PhD Aspirant | Computer Science Researcher | Software Engineer</p>
+      <div class="links">
+        <a href="mailto:faraz15-12948@diu.edu.bd">Email</a> |
+        <a href="https://www.linkedin.com/in/faraz-ahmed3/" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/faraz12948" target="_blank">GitHub</a>
+      </div>
+      <a href="cv_faraz_ahmed.pdf" download>
+        <button class="download-btn">📄 Download CV</button>
+      </a>
+    </div>
+  </header>
+
+  <div class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a Computer Science researcher and software engineer with strong academic standing and hands-on experience in machine learning and backend development. I graduated in the top 2% of my class and am currently working on research focused on accented Bengali speech recognition. My ambition is to pursue a PhD where I can advance research in speech processing, deep learning, and applied AI systems.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>
+          <strong>B.Sc. in Computer Science and Engineering</strong> – Daffodil International University (2019–2023)<br />
+          CGPA: 3.84/4.00 (Top 2%)<br />
+          Thesis: “Low Resource Language ASR”
+        </li>
+      </ul>
+    </section>
+
+    <section id="research">
+      <h2>Research Experience</h2>
+      <ul>
+        <li>
+          Graduate Researcher – Daffodil International University (Jan 2025 – Present)<br />
+          Supervisor: Md. Zahid Hasan<br />
+          First author of “A Proposed Multi-Branch Fusion Model for Chittagong-Accented Bengali Speech Recognition” (under review).
+        </li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <ul>
+        <li>“A Proposed Multi-Branch Fusion Model for Chittagong-Accented Bengali Speech Recognition” (Under Review)</li>
+        <li>Rokoni, S., Islam, M. T., Ishtiaque, M. S., Bhuiyan, F. A., Ahamad, R., Sholi, R. T., ... & Masum, M. (2024). “A study review of machine learning in agriculture: Applications and techniques.”</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Work Experience</h2>
+      <ul>
+        <li>
+          <strong>Software Engineer</strong> – Spectrum Software (2023 – Present)<br />
+          • Collaborated with ML team to integrate and deploy models into production.<br />
+          • Worked on scalable ML-based systems.<br />
+          • Mentored junior developers on best practices.<br />
+          • Coordinated across research, backend, and product teams.
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Programming:</strong> Python, C++, JavaScript, TypeScript</li>
+        <li><strong>ML/DL:</strong> PyTorch, TensorFlow, Scikit-learn</li>
+        <li><strong>Databases:</strong> PostgreSQL, MongoDB</li>
+        <li><strong>Tools:</strong> Git, Docker, LaTeX, Linux</li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2025 Faraz Ahmed Bhuiyan
+  </footer>
+</body>
+</html>
